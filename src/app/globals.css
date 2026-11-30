@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/* RootTop HR design tokens (from the design system's tokens.json) */
+@theme {
+  --font-sans: "SF Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+
+  --color-page-bg: #f2f4f7;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #fafafa;
+  --color-table-head: #eef2f6;
+  --color-line: #eaecf0;
+  --color-line-soft: #f2f4f7;
+
+  --color-ink: #000000;
+  --color-ink-strong: #101828;
+  --color-ink-body: #344054;
+  --color-ink-muted: #667085;
+  --color-ink-faint: #98a2b3;
+
+  --color-primary: #3866ff;
+  --color-primary-400: #6085ff;
+  --color-primary-200: #c1d0ff;
+  --color-primary-25: #f2f5ff;
+  --color-primary-tint: #f5f8ff;
+
+  --color-banner-start: #496cdf;
+  --color-banner-end: #7160ef;
+  --color-on-banner: #ffffff;
+
+  --color-accent-orange: #f38744;
+  --color-accent-orange-25: #fef6ee;
+
+  --color-success: #12b76a;
+  --color-success-strong: #039855;
+  --color-danger: #f04438;
+  --color-warning: #fdb022;
+  --color-warning-strong: #ef6820;
+  --color-visit: #9b59b6;
+  --color-weekend: #b4a5f5;
+  --color-info: #6cd4e6;
+  --color-calendar-title: #2e2e5f;
+
+  --radius-sm: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 16px;
+
+  --shadow-card-hover: 0px 4px 20px -2px rgba(42, 100, 216, 0.1);
+  --shadow-navbar: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+  --shadow-dropdown: 0px 12px 16px -4px rgba(16, 24, 40, 0.08);
+
+  --spacing-navbar: 72px;
+  --spacing-banner: 120px;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-page-bg font-sans text-ink-body;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-primary;
+  }
+}
+
+@utility scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line) transparent;
+}
